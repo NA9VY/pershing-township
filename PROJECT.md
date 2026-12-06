@@ -39,7 +39,8 @@
   - Election of officers → IC 36-6-6-7
   - Board of Finance organization → IC 5-13-7-5 / IC 5-13-7-6
   - Investment report review → IC 5-13-7-7
-- **Other business items:** open house review, property review (property cards, Lucas Cemetery ownership, Capital improvements), meeting schedule/location, website/phone/PO box/email, approval of park rules, public comment
+  - Adoption of Township Assistance Standards → IC 12-20-5.5-1
+- **Other business items:** Adoption of Township Assistance Standards (IC 12-20-5.5-1), open house review, property review (property cards, Lucas Cemetery ownership, Capital improvements), meeting schedule/location, website/phone/PO box/email, approval of park rules, public comment
 
 ## Deputy Trustee
 - Meagan Wolterman named Deputy / Designee (IC 36-6-4-18)
