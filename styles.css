@@ -37,7 +37,7 @@ nav ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1rem;
+  gap: 0.5rem;
 }
 
 nav a {
@@ -45,10 +45,47 @@ nav a {
   text-decoration: none;
   padding: 0.5rem 0.75rem;
   border-radius: 4px;
+  display: block;
 }
 
 nav a:hover,
 nav a.active {
+  background: #4a90e2;
+}
+
+/* Dropdown styles */
+nav .dropdown {
+  position: relative;
+}
+
+nav .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #2c5282;
+  min-width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  border-radius: 4px;
+  z-index: 100;
+  flex-direction: column;
+  padding: 0.25rem 0;
+}
+
+nav .dropdown:hover .dropdown-menu {
+  display: flex;
+}
+
+nav .dropdown-menu li {
+  margin: 0;
+}
+
+nav .dropdown-menu a {
+  padding: 0.6rem 1rem;
+  white-space: nowrap;
+}
+
+nav .dropdown-menu a:hover {
   background: #4a90e2;
 }
 
