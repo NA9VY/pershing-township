@@ -17,7 +17,7 @@
 │   └── township-map.jpg
 └── TownshipDocs/
     ├── Agenda/
-    │   └── Pershing-Township-Board-Agenda-January-6-2027.pdf
+    │   └── Pershing-Township-Board-Agenda-January-5-2027.pdf
     ├── Minutes/
     │   └── minutes-2026-*.pdf
     ├── PressReleases/
@@ -31,8 +31,8 @@
         └── Pershing_Township_Facility_Rental_Agreement_Fillable.pdf
 ```
 
-## January 6, 2027 Organizational Meeting
-- **Date/Time:** Tuesday, January 6, 2027 — 6:00 PM
+## January 5, 2027 Organizational Meeting
+- **Date/Time:** Tuesday, January 5, 2027 — 6:00 PM
 - **Location:** Pershing Township Fire Department
 - **Agenda status:** Tentative (posted early for comments; becomes official at start of meeting)
 - **Statutory citations on agenda:**
@@ -61,4 +61,4 @@
 - Images and PDFs cleaned out of repository root into organized folders (Dec 2026)
 
 ## Last Updated
-December 6, 2026
+December 10, 2026
