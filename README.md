@@ -17,4 +17,4 @@ This is a simple static site intended for GitHub Pages (or later an official dom
 ## Development
 Open any `.html` file in a browser to preview. Shared styles are in `styles.css`.
 
-<!-- Rebuild trigger: 2026-12-30 -->
+<!-- Rebuild trigger: 2026-12-30 13:33 -->
